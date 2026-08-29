@@ -2,10 +2,11 @@
     --nunito: 'Nunito', sans-serif;
     --montserrat: 'Montserrat', sans-serif;
     --orange: #425eab;
-    --white : white;
+    --white: white;
 }
 
-p, li {
+p,
+li {
     font-family: var(--nunito);
     font-size: 16px;
 }
@@ -14,7 +15,12 @@ p {
     line-height: 200%;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--montserrat);
 }
 
