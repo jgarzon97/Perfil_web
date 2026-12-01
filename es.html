@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jorge Garzón - Backend Developer</title>
+    <title>Jorge Garzón - Desarrollador backend</title>
 
     <link rel="stylesheet" href="asset/css/normalize.css">
     <link rel="stylesheet" href="asset/css/bulma.min.css">
@@ -19,10 +19,12 @@
     <link rel="stylesheet" href="asset/css/social.css">
     <link rel="icon" href="asset/images/svg/logo.svg" />
 
+</head>
+
 <body>
-    <div class=" master">
-        <div class="sidenav">
-            <a href="#home" class="logo">
+    <div class="master">
+        <nav class="sidenav" aria-label="Principal">
+            <a href="#home" class="logo" aria-label="Inicio">
                 <img src="asset/images/svg/logo.svg" alt="">
             </a>
 
@@ -58,8 +60,8 @@
                     </a>
                 </li>
             </ul>
-        </div>
-        <div class="main-content">
+        </nav>
+        <main class="main-content">
             <section id="home">
                 <div class="float-contact">
                     <p><i class="fa fa-phone"></i> +593 98 400 7279 <span class="spacer">|</span> <i
@@ -79,8 +81,7 @@
                             <p>Diseño y desarrollo soluciones digitales centradas en la usabilidad, la funcionalidad y
                                 el mundo real problemas.
                             </p>
-                            <!-- Por privacidad -->
-                            <a href="ahora no" target="_blank" class="btn">Descargar CV</a>
+                            <a href="#contact" class="btn">Contáctame</a>
                         </div>
                         <div class="column is-6">
                             <div class="offset-img">
@@ -95,7 +96,7 @@
                 <div class="container">
                     <div class="columns">
                         <div class="column is-4">
-                            <img src="asset/images/pic-2.png" alt="">
+                            <img src="asset/images/pic-2.webp" width="1200" height="1200" loading="lazy" decoding="async" alt="">
                         </div>
                         <div class="column is-1">
                             <div class="spacer"></div>
@@ -222,7 +223,7 @@
                         <div class="column is-4">
                             <div class="mason-item">
                                 <figure>
-                                    <img src="asset/images/projects/project01.png" alt="Elake Tienda Solidaria">
+                                    <img src="asset/images/projects/project01.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Elake Tienda Solidaria">
                                 </figure>
                                 <div class="text">
                                     <h5>Elake Tienda Solidaria</h5>
@@ -239,7 +240,7 @@
                                 rel="noopener noreferrer">
                                 <div class="mason-item">
                                     <figure>
-                                        <img src="asset/images/projects/project05.png"
+                                        <img src="asset/images/projects/project05.webp" width="1200" height="675" loading="lazy" decoding="async"
                                             alt="Sistema de Gestión de Turnos">
                                     </figure>
                                     <div class="text">
@@ -258,7 +259,7 @@
                                 rel="noopener noreferrer">
                                 <div class="mason-item">
                                     <figure>
-                                        <img src="asset/images/projects/project02.png" alt="Métodos Numéricos">
+                                        <img src="asset/images/projects/project02.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Métodos Numéricos">
                                     </figure>
                                     <div class="text">
                                         <h5>Métodos Numéricos</h5>
@@ -279,7 +280,7 @@
                                 rel="noopener noreferrer">
                                 <div class="mason-item">
                                     <figure>
-                                        <img src="asset/images/projects/project03.png" alt="Control de Pedidos">
+                                        <img src="asset/images/projects/project03.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Control de Pedidos">
                                     </figure>
                                     <div class="text">
                                         <h5>Control de Pedidos</h5>
@@ -295,7 +296,7 @@
                         <div class="column is-4">
                             <div class="mason-item">
                                 <figure>
-                                    <img src="asset/images/projects/project04.png" alt="SIMMO">
+                                    <img src="asset/images/projects/project04.webp" width="1200" height="675" loading="lazy" decoding="async" alt="SIMMO">
                                 </figure>
                                 <div class="text">
                                     <h5>SIMMO</h5>
@@ -344,20 +345,18 @@
                     </div>
                 </div>
             </section>
-        </div>
+        </main>
+    </div>
 
-        <footer>
-            <div class="container">
-                <div class="columns">
-                    <div class="column is-12 has-text-centered">
-                        <p>Hecho con el ❤ por Jorge Garzón - Diseñador Web</p>
-                    </div>
+    <footer id="footer">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-12 has-text-centered">
+                    <p>Hecho con el ❤ por Jorge Garzón - Diseñador Web</p>
                 </div>
             </div>
-        </footer>
-
-        <script src="asset/js/jquery-1.11.0.min.js"></script>
-        <script src="asset/js/main.js"></script>
+        </div>
+    </footer>
 </body>
 
 </html>
