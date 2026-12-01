@@ -92,7 +92,8 @@ h6 {
     background: var(--orange);
 }
 
-.main-nav li:hover {
+.main-nav li:hover,
+.main-nav li:focus-within {
     width: 240px;
 }
 
@@ -179,12 +180,14 @@ h6 {
     -webkit-transition: all ease-out 0.3s;
 }
 
-.mason-item:hover .text {
+.mason-item:hover .text,
+a:focus-visible .mason-item .text {
     opacity: 1;
     bottom: 0;
 }
 
-.mason-item:hover img {
+.mason-item:hover img,
+a:focus-visible .mason-item img {
     opacity: 0.3;
 }
 
@@ -416,14 +419,20 @@ footer {
     }
 
     .main-nav li a .text {
-        display: none;
+        position: absolute;
+        clip-path: inset(50%);
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
     }
 
     .main-nav li a .ico {
         width: 100%;
     }
 
-    .main-nav li:hover {
+    .main-nav li:hover,
+    .main-nav li:focus-within {
         width: calc(100% / 5);
     }
 
@@ -447,7 +456,8 @@ footer {
         font-size: 14px;
     }
 
-    section {
+    section,
+    footer {
         padding-left: 20px;
         padding-right: 20px;
     }
@@ -498,5 +508,22 @@ footer {
 
     #home p.sub-1 {
         margin-bottom: 0;
+    }
+}
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@media (hover: none) {
+    .mason-item .text {
+        position: static;
+        opacity: 1;
+        padding: 16px;
+    }
+
+    .mason-item:hover img {
+        opacity: 1;
     }
 }
